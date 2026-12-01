@@ -17,7 +17,6 @@ class Solution:
             )
         left = 1
         right = min(n * min(a, b, c), 2 * 10**9)
-
         while left < right:
             mid = (left + right) // 2
             if count_ugly(mid) >= n:
