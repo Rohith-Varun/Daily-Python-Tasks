@@ -15,7 +15,6 @@ class Solution:
                 - x // lcm_ac
                 + x // lcm_abc
             )
-
         left = 1
         right = min(n * min(a, b, c), 2 * 10**9)
 
