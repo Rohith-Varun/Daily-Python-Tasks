@@ -5,7 +5,6 @@ class Solution:
         lcm_bc = math.lcm(b, c)
         lcm_ac = math.lcm(a, c)
         lcm_abc = math.lcm(lcm_ab, c)
-
         def count_ugly(x: int) -> int:
             return (
                 x // a
