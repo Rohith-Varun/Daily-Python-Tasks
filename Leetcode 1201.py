@@ -1,6 +1,5 @@
 import math
 
-
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
         lcm_ab = math.lcm(a, b)
