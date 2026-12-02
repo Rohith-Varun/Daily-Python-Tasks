@@ -8,7 +8,6 @@ class Solution:
                 parent[x] = parent[parent[x]]
                 x = parent[x]
             return x
-
         def union(a: int, b: int) -> None:
             ra, rb = find(a), find(b)
             if ra == rb:
