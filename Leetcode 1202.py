@@ -26,5 +26,4 @@ class Solution:
             groups[root].append(ch)
         for chars in groups.values():
             chars.sort(reverse=True)
-
         return "".join(groups[find(i)].pop() for i in range(n))
