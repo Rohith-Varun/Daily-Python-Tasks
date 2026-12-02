@@ -18,7 +18,6 @@ class Solution:
             size[ra] += size[rb]
         for a, b in pairs:
             union(a, b)
-
         groups: dict[int, list[str]] = {}
         for i, ch in enumerate(s):
             root = find(i)
