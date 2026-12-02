@@ -16,7 +16,6 @@ class Solution:
                 ra, rb = rb, ra
             parent[rb] = ra
             size[ra] += size[rb]
-
         for a, b in pairs:
             union(a, b)
 
