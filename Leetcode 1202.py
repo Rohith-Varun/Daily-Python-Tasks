@@ -24,7 +24,6 @@ class Solution:
             if root not in groups:
                 groups[root] = []
             groups[root].append(ch)
-
         for chars in groups.values():
             chars.sort(reverse=True)
 
