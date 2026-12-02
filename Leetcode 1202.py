@@ -3,7 +3,6 @@ class Solution:
         n = len(s)
         parent = list(range(n))
         size = [1] * n
-
         def find(x: int) -> int:
             while parent[x] != x:
                 parent[x] = parent[parent[x]]
