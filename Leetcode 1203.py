@@ -42,7 +42,6 @@ class Solution:
         grouped_items: list[list[int]] = [[] for _ in range(total_groups)]
         for item in item_order:
             grouped_items[group[item]].append(item)
-
         result: list[int] = []
         for g in group_order:
             result.extend(grouped_items[g])
