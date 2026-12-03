@@ -22,7 +22,6 @@ class Solution:
                 if prev_group != curr_group:
                     group_adj[prev_group].append(curr_group)
                     group_indegree[curr_group] += 1
-
         def topo_sort(adj: list[list[int]], indegree: list[int], count: int) -> list[int]:
             queue = deque(node for node in range(count) if indegree[node] == 0)
             order: list[int] = []
