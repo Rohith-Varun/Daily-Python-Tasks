@@ -39,7 +39,6 @@ class Solution:
         item_order = topo_sort(item_adj, item_indegree, n)
         if not item_order:
             return []
-
         grouped_items: list[list[int]] = [[] for _ in range(total_groups)]
         for item in item_order:
             grouped_items[group[item]].append(item)
