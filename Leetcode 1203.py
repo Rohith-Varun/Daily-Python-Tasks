@@ -33,7 +33,6 @@ class Solution:
                     if indegree[nxt] == 0:
                         queue.append(nxt)
             return order if len(order) == count else []
-
         group_order = topo_sort(group_adj, group_indegree, total_groups)
         if not group_order:
             return []
