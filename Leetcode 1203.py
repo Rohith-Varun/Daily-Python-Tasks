@@ -11,7 +11,6 @@ class Solution:
         total_groups = next_group_id
         group_adj: list[list[int]] = [[] for _ in range(total_groups)]
         group_indegree = [0] * total_groups
-
         item_adj: list[list[int]] = [[] for _ in range(n)]
         item_indegree = [0] * n
 
