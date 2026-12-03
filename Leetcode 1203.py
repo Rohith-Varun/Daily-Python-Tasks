@@ -18,7 +18,6 @@ class Solution:
             for prev in beforeItems[curr]:
                 item_adj[prev].append(curr)
                 item_indegree[curr] += 1
-
                 prev_group = group[prev]
                 if prev_group != curr_group:
                     group_adj[prev_group].append(curr_group)
