@@ -45,5 +45,4 @@ class Solution:
         result: list[int] = []
         for g in group_order:
             result.extend(grouped_items[g])
-
         return result
