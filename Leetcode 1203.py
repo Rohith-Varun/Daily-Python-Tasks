@@ -36,7 +36,6 @@ class Solution:
         group_order = topo_sort(group_adj, group_indegree, total_groups)
         if not group_order:
             return []
-
         item_order = topo_sort(item_adj, item_indegree, n)
         if not item_order:
             return []
