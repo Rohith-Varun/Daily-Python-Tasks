@@ -8,7 +8,6 @@ class Solution:
             if group[i] == -1:
                 group[i] = next_group_id
                 next_group_id += 1
-
         total_groups = next_group_id
 
         group_adj: list[list[int]] = [[] for _ in range(total_groups)]
