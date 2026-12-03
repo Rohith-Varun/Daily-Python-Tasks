@@ -13,7 +13,6 @@ class Solution:
         group_indegree = [0] * total_groups
         item_adj: list[list[int]] = [[] for _ in range(n)]
         item_indegree = [0] * n
-
         for curr in range(n):
             curr_group = group[curr]
             for prev in beforeItems[curr]:
