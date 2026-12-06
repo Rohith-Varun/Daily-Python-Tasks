@@ -8,7 +8,6 @@ class Solution:
       adj[u].append(v)
       out_deg[u] += 1
       in_deg[v] += 1
-
     start = pairs[0][0]
     for u in out_deg:
       if out_deg[u] - in_deg[u] == 1:
