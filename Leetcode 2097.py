@@ -13,7 +13,6 @@ class Solution:
       if out_deg[u] - in_deg[u] == 1:
         start = u
         break
-
     path = []
     stack = [start]
 
