@@ -21,6 +21,5 @@ class Solution:
         stack.append(adj[curr].pop())
       else:
         path.append(stack.pop())
-
     path.reverse()
     return [[path[i], path[i + 1]] for i in range(len(path) - 1)]
