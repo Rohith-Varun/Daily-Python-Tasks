@@ -15,7 +15,6 @@ class Solution:
         break
     path = []
     stack = [start]
-
     while stack:
       curr = stack[-1]
       if adj[curr]:
