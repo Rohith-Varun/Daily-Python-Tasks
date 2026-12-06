@@ -4,7 +4,6 @@ class Solution:
     adj = defaultdict(list)
     out_deg = defaultdict(int)
     in_deg = defaultdict(int)
-
     for u, v in pairs:
       adj[u].append(v)
       out_deg[u] += 1
