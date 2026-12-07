@@ -3,7 +3,6 @@ class Solution:
         n = len(hamsters)
         buckets = 0
         i = 0
-
         while i < n:
             if hamsters[i] == "H":
                 if i + 1 < n and hamsters[i + 1] == ".":
