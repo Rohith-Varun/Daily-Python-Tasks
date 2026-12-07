@@ -14,5 +14,4 @@ class Solution:
                 else:
                     return -1
             i += 1
-
         return buckets
