@@ -9,7 +9,6 @@ class Solution:
             left_sum += nums[i]
             left_count = i + 1
             left_avg = left_sum // left_count
-
             right_count = n - i - 1
             if right_count > 0:
                 right_sum = total_sum - left_sum
