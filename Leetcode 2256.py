@@ -5,7 +5,6 @@ class Solution:
         left_sum = 0
         min_diff = float("inf")
         ans = 0
-
         for i in range(n):
             left_sum += nums[i]
             left_count = i + 1
