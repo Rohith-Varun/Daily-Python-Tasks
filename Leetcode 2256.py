@@ -19,5 +19,4 @@ class Solution:
             if diff < min_diff:
                 min_diff = diff
                 ans = i
-
         return ans
