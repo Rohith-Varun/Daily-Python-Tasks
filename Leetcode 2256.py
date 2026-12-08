@@ -15,7 +15,6 @@ class Solution:
                 right_avg = right_sum // right_count
             else:
                 right_avg = 0
-
             diff = abs(left_avg - right_avg)
             if diff < min_diff:
                 min_diff = diff
