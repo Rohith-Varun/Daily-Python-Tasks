@@ -1,5 +1,4 @@
 from collections import defaultdict
-
 class Solution:
     def matchReplacement(self, s: str, sub: str, mappings: list[list[str]]) -> bool:
         allowed = defaultdict(set)
