@@ -15,5 +15,4 @@ class Solution:
                     break
             if matched:
                 return True
-
         return False
