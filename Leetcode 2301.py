@@ -4,7 +4,6 @@ class Solution:
         allowed = defaultdict(set)
         for old_ch, new_ch in mappings:
             allowed[old_ch].add(new_ch)
-
         n, m = len(s), len(sub)
         for start in range(n - m + 1):
             matched = True
