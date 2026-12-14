@@ -2,7 +2,6 @@ class Solution:
     def countPyramids(self, grid: list[list[int]]) -> int:
         m, n = len(grid), len(grid[0])
         total = 0
-
         # 1. Standard pyramids (apex at top, expanding downward)
         dp = [[0] * n for _ in range(m)]
         for r in range(m - 1, -1, -1):
