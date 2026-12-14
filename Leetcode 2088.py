@@ -15,7 +15,6 @@ class Solution:
                         dp[r][c] = 1
                     if dp[r][c] > 1:
                         total += dp[r][c] - 1
-        
         inv = [[0] * n for _ in range(m)]
         for r in range(m):
             for c in range(n):
