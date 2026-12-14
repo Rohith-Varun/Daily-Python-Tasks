@@ -28,5 +28,4 @@ class Solution:
                         inv[r][c] = 1
                     if inv[r][c] > 1:
                         total += inv[r][c] - 1
-
         return total
