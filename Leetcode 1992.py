@@ -14,7 +14,6 @@ class Solution:
                     c2 = c1
                     while c2 + 1 < n and row1[c2 + 1] == 1:
                         c2 += 1
-
                     append([r1, c1, r2, c2])
 
                     width = c2 - c1 + 1
