@@ -4,7 +4,6 @@ class Solution:
         n = len(land[0])
         res: list[list[int]] = []
         append = res.append
-
         for r1 in range(m):
             row1 = land[r1]
             for c1 in range(n):
