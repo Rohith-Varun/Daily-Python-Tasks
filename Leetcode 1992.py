@@ -19,5 +19,4 @@ class Solution:
                     zero_slice = [0] * width
                     for r in range(r1, r2 + 1):
                         land[r][c1 : c2 + 1] = zero_slice
-
         return res
