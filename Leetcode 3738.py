@@ -12,7 +12,6 @@ class Solution:
         for i in range(n - 2, -1, -1):
             if nums[i] <= nums[i + 1]:
                 right[i] = right[i + 1] + 1
-        
         ans = max(left)
 
         # Try replacing each index i
