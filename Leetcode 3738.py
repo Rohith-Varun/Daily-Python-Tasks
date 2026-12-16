@@ -13,7 +13,7 @@ class Solution:
             if nums[i] <= nums[i + 1]:
                 right[i] = right[i + 1] + 1
         ans = max(left)
-        # Try replacing each index i
+        
         for i in range(n):
             a = left[i - 1] if i > 0 else 0
             b = right[i + 1] if i + 1 < n else 0
