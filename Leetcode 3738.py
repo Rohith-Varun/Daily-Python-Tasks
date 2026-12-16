@@ -20,5 +20,4 @@ class Solution:
                 ans = max(ans, a + b + 1)
             else:
                 ans = max(ans, max(a, b) + 1)
-
         return ans
