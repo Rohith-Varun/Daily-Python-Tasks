@@ -4,7 +4,6 @@ class Solution:
         n = len(nums)
         if n <= 2:
             return n
-
         # left[i]: length of longest non-decreasing subarray ending at index i
         left = [1] * n
         for i in range(1, n):
