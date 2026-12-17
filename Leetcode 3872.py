@@ -21,7 +21,6 @@ class Solution:
                 ans = max(ans, L[i - 1] + 1)
             if i < n - 1:
                 ans = max(ans, R[i + 1] + 1)
-            
             if 0 < i < n - 1:
                 diff = nums[i + 1] - nums[i - 1]
                 if diff % 2 == 0:
