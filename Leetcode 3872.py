@@ -17,7 +17,6 @@ class Solution:
                 R[i] = 2
         ans = max(L)
         for i in range(n):
-            
             if i > 0:
                 ans = max(ans, L[i - 1] + 1)
                 
