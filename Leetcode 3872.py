@@ -19,7 +19,6 @@ class Solution:
         for i in range(n):
             if i > 0:
                 ans = max(ans, L[i - 1] + 1)
-            
             if i < n - 1:
                 ans = max(ans, R[i + 1] + 1)
                 
