@@ -28,5 +28,4 @@ class Solution:
                     left_len = L[i - 1] if (i >= 2 and nums[i - 1] - nums[i - 2] == d) else 1
                     right_len = R[i + 1] if (i <= n - 3 and nums[i + 2] - nums[i + 1] == d) else 1
                     ans = max(ans, left_len + 1 + right_len)
-                    
         return ans
