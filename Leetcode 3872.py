@@ -15,7 +15,6 @@ class Solution:
                 R[i] = R[i + 1] + 1
             else:
                 R[i] = 2
-                
         ans = max(L)
         
         for i in range(n):
