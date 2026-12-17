@@ -8,7 +8,6 @@ class Solution:
                 L[i] = L[i - 1] + 1
             else:
                 L[i] = 2
-                
         # R[i]: longest arithmetic subarray starting at i
         R = [1] * n
         R[n - 2] = 2
