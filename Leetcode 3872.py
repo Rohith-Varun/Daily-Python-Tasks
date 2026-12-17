@@ -8,7 +8,6 @@ class Solution:
                 L[i] = L[i - 1] + 1
             else:
                 L[i] = 2
-        
         R = [1] * n
         R[n - 2] = 2
         for i in range(n - 3, -1, -1):
