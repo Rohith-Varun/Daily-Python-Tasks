@@ -1,7 +1,6 @@
 class Solution:
     def longestArithmetic(self, nums: List[int]) -> int:
         n = len(nums)
-        # L[i]: longest arithmetic subarray ending at i
         L = [1] * n
         L[1] = 2
         for i in range(2, n):
