@@ -16,7 +16,6 @@ class Solution:
             else:
                 R[i] = 2
         ans = max(L)
-        
         for i in range(n):
             # 1. Extend only the left subarray
             if i > 0:
