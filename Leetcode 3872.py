@@ -17,7 +17,7 @@ class Solution:
                 R[i] = 2
         ans = max(L)
         for i in range(n):
-            # 1. Extend only the left subarray
+            
             if i > 0:
                 ans = max(ans, L[i - 1] + 1)
                 
