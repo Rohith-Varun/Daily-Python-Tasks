@@ -25,7 +25,6 @@ class Solution:
                     bs.pop()
                 else:
                     break
-
             ms.append(m)
             bs.append(b)
 
