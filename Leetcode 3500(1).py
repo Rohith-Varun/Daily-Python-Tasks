@@ -32,7 +32,6 @@ class Solution:
                     dq.popleft()
                 else:
                     break
-
             m_best, b_best = dq[0]
             dp_next = m_best * x + b_best + constant
 
