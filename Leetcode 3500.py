@@ -1,7 +1,6 @@
 from itertools import accumulate
 from typing import List
 
-
 class Solution:
     def minimumCost(self, nums: List[int], cost: List[int], k: int) -> int:
         # C-speed prefix sums (1-indexed)
