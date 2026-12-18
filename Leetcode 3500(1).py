@@ -11,7 +11,7 @@ class Solution:
         total_cost = pref_cost[n]
         constant = k * total_cost
         dq = deque()
-        dp_next = 0  # dp[i + 1], initialized to dp[n] = 0
+        dp_next = 0
         for i in range(n - 1, -1, -1):
             # Insert line for j = i: m = -(pref_nums[i+1] + k), b = pref_nums[i+1]*pref_cost[i+1] + dp[i+1]
             pn = pref_nums[i + 1]
