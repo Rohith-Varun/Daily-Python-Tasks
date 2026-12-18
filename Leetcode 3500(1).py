@@ -13,7 +13,6 @@ class Solution:
         dq = deque()
         dp_next = 0
         for i in range(n - 1, -1, -1):
-            
             pn = pref_nums[i + 1]
             m = -(pn + k)
             b = pn * pref_cost[i + 1] + dp_next
