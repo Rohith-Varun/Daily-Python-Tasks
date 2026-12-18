@@ -25,7 +25,6 @@ class Solution:
                     break
             dq.append((m, b))
 
-            
             x = pref_cost[i]
             while len(dq) >= 2:
                 m1, b1 = dq[0]
