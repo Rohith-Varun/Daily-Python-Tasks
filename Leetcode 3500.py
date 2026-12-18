@@ -28,7 +28,7 @@ class Solution:
             ms.append(m)
             bs.append(b)
 
-            # Query at strictly decreasing x = pref_cost[i]
+            
             x = pref_cost[i]
             while len(ms) - head >= 2:
                 if ms[head] * x + bs[head] >= ms[head + 1] * x + bs[head + 1]:
