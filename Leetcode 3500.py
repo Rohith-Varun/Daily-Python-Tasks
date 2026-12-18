@@ -27,8 +27,6 @@ class Solution:
                     break
             ms.append(m)
             bs.append(b)
-
-            
             x = pref_cost[i]
             while len(ms) - head >= 2:
                 if ms[head] * x + bs[head] >= ms[head + 1] * x + bs[head + 1]:
