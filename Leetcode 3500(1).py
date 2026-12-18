@@ -4,7 +4,6 @@ class Solution:
     def minimumCost(self, nums: List[int], cost: List[int], k: int) -> int:
         n = len(nums)
 
-        
         pref_nums = [0] * (n + 1)
         pref_cost = [0] * (n + 1)
         for i in range(n):
