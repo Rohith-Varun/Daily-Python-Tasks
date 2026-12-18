@@ -33,7 +33,6 @@ class Solution:
                     head += 1
                 else:
                     break
-
             dp_next = ms[head] * x + bs[head] + constant
 
         return dp_next
