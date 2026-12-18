@@ -15,7 +15,6 @@ class Solution:
             pc_next = pref_cost[i + 1]
             m = -(pn + k)
             b = pn * pc_next + dp_next
-
             
             while len(ms) - head >= 2:
                 m1 = ms[-2]
