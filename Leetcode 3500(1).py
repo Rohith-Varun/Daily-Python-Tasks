@@ -10,7 +10,6 @@ class Solution:
             pref_cost[i + 1] = pref_cost[i] + cost[i]
         total_cost = pref_cost[n]
         constant = k * total_cost
-
         dq = deque()
         dp_next = 0  # dp[i + 1], initialized to dp[n] = 0
 
