@@ -11,7 +11,7 @@ class Solution:
         total_cost = pref_cost[n]
         constant = k * total_cost
 
-        # Monotonic deque storing lines (m, b) with strictly increasing slopes
+        # 
         dq = deque()
         dp_next = 0  # dp[i + 1], initialized to dp[n] = 0
 
