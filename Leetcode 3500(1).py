@@ -8,7 +8,6 @@ class Solution:
         for i in range(n):
             pref_nums[i + 1] = pref_nums[i] + nums[i]
             pref_cost[i + 1] = pref_cost[i] + cost[i]
-
         total_cost = pref_cost[n]
         constant = k * total_cost
 
