@@ -34,5 +34,4 @@ class Solution:
                 else:
                     break
             dp_next = ms[head] * x + bs[head] + constant
-
         return dp_next
