@@ -34,5 +34,4 @@ class Solution:
                     break
             m_best, b_best = dq[0]
             dp_next = m_best * x + b_best + constant
-
         return dp_next
