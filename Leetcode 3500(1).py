@@ -17,7 +17,7 @@ class Solution:
             m = -(pn + k)
             b = pn * pref_cost[i + 1] + dp_next
 
-            # Maintain lower envelope: remove dq[-1] if x(dq[-2], dq[-1]) <= x(dq[-1], new)
+            
             while len(dq) >= 2:
                 m1, b1 = dq[-2]
                 m2, b2 = dq[-1]
