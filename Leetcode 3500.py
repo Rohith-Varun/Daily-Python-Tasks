@@ -6,7 +6,6 @@ class Solution:
         pref_cost = list(accumulate(cost, initial=0))
         n = len(nums)
         constant = k * pref_cost[n]
-        
         ms = []
         bs = []
         head = 0
