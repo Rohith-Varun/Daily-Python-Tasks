@@ -16,7 +16,6 @@ class Solution:
             pn = pref_nums[i + 1]
             m = -(pn + k)
             b = pn * pref_cost[i + 1] + dp_next
-
             while len(dq) >= 2:
                 m1, b1 = dq[-2]
                 m2, b2 = dq[-1]
