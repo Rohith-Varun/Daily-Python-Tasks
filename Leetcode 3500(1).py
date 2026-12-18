@@ -11,7 +11,6 @@ class Solution:
         total_cost = pref_cost[n]
         constant = k * total_cost
 
-        # 
         dq = deque()
         dp_next = 0  # dp[i + 1], initialized to dp[n] = 0
 
