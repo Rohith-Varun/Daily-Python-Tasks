@@ -16,7 +16,7 @@ class Solution:
             m = -(pn + k)
             b = pn * pc_next + dp_next
 
-            # Maintain lower envelope using integer cross-multiplication
+            
             while len(ms) - head >= 2:
                 m1 = ms[-2]
                 b1 = bs[-2]
