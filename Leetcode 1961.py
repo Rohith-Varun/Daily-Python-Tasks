@@ -8,5 +8,5 @@ class Solution:
             i += len(word)
             if i == n:
                 return True
-            
+        
         return False
