@@ -9,7 +9,6 @@ class Solution:
                 mid = stack.pop()
                 ans -= nums[mid] * (mid - stack[-1]) * (i - mid)
             stack.append(i)
-
         stack = [-1]
         for i in range(n + 1):
             val = nums[i] if i < n else 10**18
