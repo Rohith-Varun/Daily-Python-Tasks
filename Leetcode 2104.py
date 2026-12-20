@@ -2,7 +2,6 @@ class Solution:
     def subArrayRanges(self, nums: list[int]) -> int:
         n = len(nums)
         ans = 0
-
         # Minimums contribution (strictly smaller on right, <= on left)
         stack = [-1]
         for i in range(n + 1):
