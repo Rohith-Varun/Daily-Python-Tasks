@@ -16,5 +16,4 @@ class Solution:
                 mid = stack.pop()
                 ans += nums[mid] * (mid - stack[-1]) * (i - mid)
             stack.append(i)
-
         return ans
