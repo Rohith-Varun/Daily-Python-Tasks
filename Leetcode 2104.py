@@ -10,7 +10,7 @@ class Solution:
                 ans -= nums[mid] * (mid - stack[-1]) * (i - mid)
             stack.append(i)
 
-        # Maximums contribution (strictly greater on right, >= on left)
+        # 
         stack = [-1]
         for i in range(n + 1):
             val = nums[i] if i < n else 10**18
