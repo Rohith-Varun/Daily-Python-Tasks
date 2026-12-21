@@ -40,7 +40,7 @@ class Solution:
                     return True
                 return False
 
-            # 
+            
             if i < n1 and dfs(i + 1, j, diff + 1):
                 return True
             return False
