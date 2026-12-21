@@ -36,7 +36,7 @@ class Solution:
                     return dfs(i + 1, j + 1, 0)
                 return False
 
-            # s1 has net wildcard lead (diff > 0): s1's wildcards cover s2[j]
+            # 
             if diff > 0:
                 if j < n2 and dfs(i, j + 1, diff - 1):
                     return True
