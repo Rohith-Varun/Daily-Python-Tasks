@@ -6,7 +6,6 @@ class Solution:
             end = start
             while end < len(s) and s[end].isdigit():
                 end += 1
-
             res = []
 
             def partitions(idx: int, cur_sum: int):
