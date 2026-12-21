@@ -27,7 +27,7 @@ class Solution:
                         return True
                 return False
 
-            # Case 2: 
+            #
             if j < n2 and s2[j].isdigit():
                 for nxt_j, length in get_lengths(s2, j):
                     if dfs(i, nxt_j, diff - length):
