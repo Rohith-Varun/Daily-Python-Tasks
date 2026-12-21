@@ -31,7 +31,6 @@ class Solution:
                     if dfs(i, nxt_j, diff - length):
                         return True
                 return False
-
             if diff == 0:
                 if i < n1 and j < n2 and s1[i] == s2[j]:
                     return dfs(i + 1, j + 1, 0)
