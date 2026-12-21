@@ -17,7 +17,6 @@ class Solution:
                     partitions(nxt, cur_sum + val)
             partitions(start, 0)
             return res
-
         @lru_cache(None)
         def dfs(i: int, j: int, diff: int) -> bool:
             # Both strings fully consumed
