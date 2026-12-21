@@ -21,7 +21,6 @@ class Solution:
         def dfs(i: int, j: int, diff: int) -> bool:
             if i == n1 and j == n2:
                 return diff == 0
-
             if i < n1 and s1[i].isdigit():
                 for nxt_i, length in get_lengths(s1, i):
                     if dfs(nxt_i, j, diff + length):
