@@ -42,5 +42,4 @@ class Solution:
             if i < n1 and dfs(i + 1, j, diff + 1):
                 return True
             return False
-
         return dfs(0, 0, 0)
