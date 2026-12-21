@@ -40,7 +40,7 @@ class Solution:
                     return True
                 return False
 
-            # s2 has net wildcard lead (diff < 0): s2's wildcards cover s1[i]
+            # 
             if i < n1 and dfs(i + 1, j, diff + 1):
                 return True
             return False
