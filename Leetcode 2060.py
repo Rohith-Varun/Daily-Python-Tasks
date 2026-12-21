@@ -15,7 +15,6 @@ class Solution:
                 for nxt in range(idx + 1, end + 1):
                     val = val * 10 + int(s[nxt - 1])
                     partitions(nxt, cur_sum + val)
-
             partitions(start, 0)
             return res
 
