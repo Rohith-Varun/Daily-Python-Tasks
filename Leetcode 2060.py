@@ -19,7 +19,7 @@ class Solution:
             return res
         @lru_cache(None)
         def dfs(i: int, j: int, diff: int) -> bool:
-            # Both strings fully consumed
+            # 
             if i == n1 and j == n2:
                 return diff == 0
 
