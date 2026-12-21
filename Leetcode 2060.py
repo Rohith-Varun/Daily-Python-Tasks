@@ -39,7 +39,6 @@ class Solution:
                 if j < n2 and dfs(i, j + 1, diff - 1):
                     return True
                 return False
-
             if i < n1 and dfs(i + 1, j, diff + 1):
                 return True
             return False
