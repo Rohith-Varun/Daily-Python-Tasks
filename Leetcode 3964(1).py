@@ -9,7 +9,7 @@ class Solution:
                 diff[left] += 1
                 diff[right + 1] -= 1
 
-        # 2
+        
         covered = [False] * n
         cur = 0
         for i in range(n):
