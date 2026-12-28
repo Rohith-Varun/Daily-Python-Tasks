@@ -20,7 +20,7 @@ class Solution:
                 i += 1
                 continue
             ans += 1
-            pos = min(n - 1, i + 1)  # covers 
+            pos = min(n - 1, i + 1)  # 
             i = pos + 2
 
         return ans
