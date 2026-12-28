@@ -3,7 +3,6 @@ class Solution:
         n = len(lights)
         diff = [0] * (n + 1)
 
-
         for i, v in enumerate(lights):
             if v > 0:
                 left = max(0, i - v)
