@@ -22,5 +22,4 @@ class Solution:
             ans += 1
             pos = min(n - 1, i + 1)
             i = pos + 2
-
         return ans
