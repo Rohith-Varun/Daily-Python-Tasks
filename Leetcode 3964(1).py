@@ -14,7 +14,7 @@ class Solution:
             cur += diff[i]
             covered[i] = cur > 0
 
-        # 3. Greedily place new bulbs (radius 1) on uncovered positions
+        # 3. 
         ans = 0
         i = 0
         while i < n:
