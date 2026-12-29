@@ -19,5 +19,4 @@ class Solution:
                     cand = cur + score[u] * pos
                     if cand > dp[nxt]:
                         dp[nxt] = cand
-
         return dp[full_mask]
