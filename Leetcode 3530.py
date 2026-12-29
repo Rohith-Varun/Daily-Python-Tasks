@@ -7,7 +7,6 @@ class Solution:
         NEG_INF = -10**30
         dp = [NEG_INF] * (1 << n)
         dp[0] = 0
-
         for mask in range(full_mask):
             cur = dp[mask]
             if cur == NEG_INF:
