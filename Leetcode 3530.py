@@ -3,7 +3,6 @@ class Solution:
         prereq = [0] * n
         for u, v in edges:
             prereq[v] |= 1 << u
-
         full_mask = (1 << n) - 1
         NEG_INF = -10**30
         dp = [NEG_INF] * (1 << n)
